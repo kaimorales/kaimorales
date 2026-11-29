@@ -1,5 +1,5 @@
-**I’m interested in AI engineering, evals, and open-source software and intelligence.**
+**I’m most interested in AI engineering, evals, and open-source software and AI.**
 
-I also like applied AI research.
+I also enjoy applied AI research.
 
-[experience](https://kmurakami.com/#/experience) · [projects](https://kmurakami.com/#/projects) · [about](https://kmurakami.com/#/about)
+[experience](https://kmurakami.com/#/experience) · [projects](https://kmurakami.com/#/projects) · [research](https://kmurakami.com/#/research) · [about](https://kmurakami.com/#/about)
